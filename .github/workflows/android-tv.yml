@@ -4,14 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       base_url:
-        description: '服务端 Base URL，不需要带 /tv，例如 https://example.com 或 http://192.168.1.10:3000'
+        description: 'https://itvs.4433.dpdns.org'
         required: true
-        default: 'http://192.168.1.10:3000'
+        default: 'https://itvs.4433.dpdns.org'
         type: string
       app_name:
-        description: 'Android TV 应用名称'
+        description: '映燃云视频'
         required: true
-        default: 'MoonTVPlus TV'
+        default: '映燃云视频'
         type: string
       version_name:
         description: '版本名'
@@ -19,7 +19,7 @@ on:
         default: '1.0.0'
         type: string
       version_code:
-        description: '版本号，必须是整数'
+        description: '1'
         required: false
         default: '1'
         type: string
